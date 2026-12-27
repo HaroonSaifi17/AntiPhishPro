@@ -1,8 +1,7 @@
 import './NavBar.css'
-import { Link, useNavigate } from 'react-router-dom'
+import { Link } from 'react-router-dom'
 
 function NavBar() {
-  const navigate = useNavigate()
   return (
     <>
     <div className='wpr-main'>
@@ -19,14 +18,13 @@ function NavBar() {
               <a href='#Home'>Home</a>
               <a href='#Solution'>Solutions</a>
               <a href='#Reports'>Reports</a>
-              <a>Community</a>
               <a href='#blog'>Blog</a>
             </li>
           </ul>
         </div>
         <div className='login-wpr'>
-          <a onClick={()=>{navigate('/signup')}}>Sign Up</a>
-          <a onClick={()=>{navigate('/login')}}>Login</a>
+          <Link to='/signup'>Sign Up</Link>
+          <Link to='/login'>Login</Link>
         </div>
       </div>
     </div>

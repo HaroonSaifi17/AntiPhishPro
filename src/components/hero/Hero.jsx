@@ -8,36 +8,26 @@ function Hero() {
       <div id='Home' className='main-hero-wpr'>
         <div className='hero-wpr'>
           <h2 className='hero-heading'>
-            Secure Your Link: Before You Click, Let AI Verify.
+            URL safety walkthrough
           </h2>
           <div className='search-wpr'>
             <div>
-              <div className='search-button'>
-                <a>URL SCAN</a>
-                <a>URL PREVIEW</a>
-              </div>
-              <div className='search'>
+              <form className='search' onSubmit={event => {
+                event.preventDefault()
+                navigate('/results')
+              }}>
                 <span>
-                  <input type='text' />
+                  <input aria-label="Example URL" placeholder="https://example.org" type="url" required pattern="https?://.+" />
                 </span>
-                <a onClick={()=> navigate('/results')}>SCAN</a>
-                <a>
-                  <i className='fa-solid fa-gear'></i>
-                </a>
-              </div>
+                <button type="submit">Try demo</button>
+              </form>
             </div>
           </div>
           <div className='hero-main'>
             <div>
-              <h1>No Phishing Allowed: AI Smartness Meets Web Detective</h1>
-              <p>
-                Our advanced AI models work tirelessly to ensure your online
-                safety. Simply paste a URL, and we'll verify its authenticity,
-                keeping you protected from phishing threats. Explore the web
-                with confidence, knowing that we've got your back.
-              </p>
-              <a className='hero-button1'>Contact Us</a>
-              <a className='hero-button2'>More Details</a>
+              <h1>Look before you click</h1>
+              <p>Check the spelling of the domain and who sent the link.
+                This demo keeps the URL in your browser. It cannot verify whether a website is safe.</p>
             </div>
             <div>
               <img src={myPhoto} alt='' />
