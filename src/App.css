@@ -4,3 +4,22 @@
     margin: 0;
     box-sizing: border-box;
 }
+
+@media (max-width: 760px) {
+  .nav-wpr, .list li, .data-facts, footer > div {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .6rem;
+  }
+  .nav-wpr .list { order: 3; width: 100%; }
+  .list li { justify-content: space-between; }
+  .login-wpr { display: flex; }
+  .nav-wpr, .list li { font-size: .875rem; }
+  .m-wpr > div, .s-wpr > div, .ll-wpr > div {
+    flex-direction: column;
+    align-items: center;
+    overflow-wrap: anywhere;
+  }
+  .hero-main > div:first-child { margin-right: 0; }
+  .data-facts > div { flex: 1 1 40%; }
+}

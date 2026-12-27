@@ -1,45 +1,13 @@
 # AntiPhishPro
 
-[![Node.js](https://img.shields.io/badge/Node.js-16.x-green.svg)](https://nodejs.org/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E.svg)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Built with TypeScript](https://img.shields.io/badge/Built_with-TypeScript-blue?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Built with Tailwind CSS](https://img.shields.io/badge/Built_with-Tailwind_CSS-blueviolet?style=flat&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
+![React](https://img.shields.io/badge/React-16324f?style=flat) ![Vite](https://img.shields.io/badge/Vite-126e65?style=flat) ![JavaScript](https://img.shields.io/badge/JavaScript-455a79?style=flat)
 
-![Screenshot](screenshots/homepage.png)
+A phishing-awareness interface that demonstrates a URL input and results screen.
 
-AntiphishPro: AI-powered protection against phishing threats. Verify URLs instantly for online safety. Your trusted guardian on the web.
+![AntiPhishPro homepage](docs/preview.jpg)
 
-## Installation
+## Getting started
 
-To get started, follow these steps:
+Run `bun install --frozen-lockfile` and `bun run dev`, then open the address printed by Vite. Use `bun run build` to create `dist/`.
 
-1. Clone this repository to your local machine.
-
-```bash
-git clone https://github.com/haroonsaifi17/AntiPhishPro.git && cd AntiPhishPro
-```
-
-2. Install project dependencies using npm
-
-```bash
-npm install
-```
-
-## Usage
-
-To run the app, use the following command:
-
-```bash
-npm run dev
-```
-
-The client app will be accessible at [http://localhost:5173](http://localhost:5173).
-
-### Contribution:
-
-Contributions are welcome! Feel free to submit pull requests or open issues for any suggestions, bug fixes, or improvements.
-
-### License:
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
-
+Use an example such as `https://example.org`. The demo checks URL format locally. It does not scan links or make safety decisions. The authentication screens are mockups.
